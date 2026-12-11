@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://figs-riverside-pizza.netlify.app/sitemap.xml
