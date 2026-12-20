@@ -26,30 +26,236 @@
 <header class="hero"><div class="eyebrow">Elizabethtown · Adirondacks</div><div class="masthead"><div><h1 class="brand">F.I.G.'S<span class="riverside">Riverside</span><span class="brand-bottom">PIZZA CAFÉ</span></h1><p class="address">215 Water Street · Elizabethtown, NY</p><p class="hours">2–8 PM · Closed Tuesdays</p></div><figure class="historic-art"><img class="historic-engraving storefront-photo" src="./IMG_20261210_204435_828.jpg" alt="F.I.G.'s Riverside Pizza Café storefront with its original sign and glowing string lights" width="1152" height="1298" decoding="async"></figure></div><a class="call inline-call" href="tel:+15184600505">Call to order · (518) 460-0505</a></header>
 <section id="home" aria-labelledby="browse-title"><div class="section-head"><h2 id="browse-title">Explore the menu</h2><button class="all-link" id="all-menu" type="button">View full menu ›</button></div><p class="menu-intro">Explore specialty pizzas, smash burgers, wings, cheesesteaks, hot sandwiches, salads and more at our Elizabethtown, NY restaurant. Call for dinner or takeout.</p><div class="tiles" id="tiles"></div><div class="install-area" id="install-area" hidden><button class="install-menu" id="install-menu" type="button" aria-expanded="false" aria-controls="install-help">＋ Add to Home Screen</button><p class="install-help" id="install-help" hidden role="status"></p></div><p class="allergy">Please let us know if you have any food allergies.</p></section>
 <section id="detail" class="menu-view" hidden aria-labelledby="detail-title"><button type="button" class="back" data-back>← Back to menu</button><div id="detail-content"></div><button type="button" class="back bottom-back" data-back>← Back to menu</button><p class="allergy">Please let us know if you have any food allergies.</p></section>
-<noscript><p>Please enable JavaScript to browse the menu, or call the restaurant at (518) 460-0505.</p></noscript><footer class="page-footer"><a href="tel:+15184600505">Call to order: (518) 460-0505</a><div>215 Water Street · Elizabethtown, NY</div></footer></main>
+<noscript><p>Please enable JavaScript to browse the menu, or call the restaurant at (518) 460-0505.</p></noscript><footer class="page-footer"><a href="tel:+15184600505">Call to order: (518) 460-0505</a><div>215 Water Street · Elizabethtown, NY</div><div>Unofficial demonstration menu · Confirm prices with the restaurant.</div></footer></main>
 
 <script>
 'use strict';
 const historicImage=document.querySelector('.historic-engraving');function hideBrokenArt(){historicImage.closest('figure').hidden=true;historicImage.closest('.masthead').classList.add('art-unavailable')}historicImage.addEventListener('error',hideBrokenArt);if(historicImage.complete&&!historicImage.naturalWidth)hideBrokenArt();
-// Menu data transcribed from the restaurant's November menu photograph.
+// Menu data transcribed from the restaurant's December 2026 menu images.
 const menu=[
-{id:'pizza',name:'Pizza',icon:'🍕',sub:'Build your own & specialties',note:'14-inch gluten-free cauliflower crust +$1.',items:[
-['Build Your Own — 18-inch','$17','Pepperoni, sausage, ham, meatball, bacon, ricotta, banana pepper, green pepper, raw red onion, black olive, fresh jalapeño, mushroom, roasted red pepper, charred onion medley, pineapple, spinach, broccoli, arugula, hot honey, garlic oil.','+$2 per topping · Pepperoni +$3'],
-['Meat Lovers','$24','Mozzarella, cup & char pepperoni, Fontanini sausage, bacon, sliced meatballs, diced ham.'],
-['Riverside White Pizza','$23','Alfredo base, mozzarella, ricotta, charred onion medley, bacon, broccoli, garlic oil, black pepper.'],
-['Adirondack Mushroom Pizza','$24','Alfredo base, mozzarella, baby bella, shiitake, oyster mushrooms, charred onion medley, garlic, fresh thyme, parmesan.'],
-['Margherita Pizza','$23','Mozzarella, house tomato sauce, fresh basil, olive oil.'],
-['Buffalo Chicken Pizza — White or Red','$23','Mozzarella, breaded chicken, red onion, ranch or blue cheese drizzle.'],
-['FIG Pizza','$24','Light layer of mozzarella, olive oil, dollops of fig spread, prosciutto, arugula, goat cheese, balsamic glaze.'],
-['Seasonal Pizza Special','$24','Rotating pizza specials capturing the essence of the season.'],
-['Caribbean Pineapple Pizza','$24','White base, mozzarella, ham, jerk-seasoned pineapple, scallion, crushed red pepper, bacon.']]},
-{id:'salads',name:'Salads',icon:'🥗',sub:'Three choices',items:[['Caesar Salad','$10','With housemade dressing.'],['Greek Salad','$12','Romaine, cucumber, tomato, red onion, kalamata olives, feta, oregano-lemon vinaigrette.'],['Arugula Salad','$9','Fresh arugula, shaved parmesan, housemade lemon vinaigrette, cracked black pepper.']]},
-{id:'burgers',name:'Burgers',icon:'🍔',sub:'Smash & mushroom Swiss',note:'Add fries +$3.50.',items:[['Single Smash Burger','$10.50'],['Double Smash Burger','$14.50'],['Mushroom Swiss Burger','', 'Single $10.50 · Double $14.50']]},
-{id:'sandwiches',name:'Hot Sandwiches',icon:'🥪',sub:'Chicken & fried fish',items:[['Chicken Parm','', 'House red sauce, garlic parmesan blend, mozzarella, Amoroso roll.','Whole $18.50 · Half $9.25'],['Buffalo Chicken','', 'House Buffalo sauce, lettuce, tomato, Swiss, Amoroso roll.','Whole $18.50 · Half $9.25'],['Classic Chicken Breast Sandwich','$12','Grilled chicken breasts, lettuce, tomato, onion.','Add fries +$3.50'],['Fried Fish Sandwich','$13','Fried cod filet, lettuce, tomato, onion, housemade tartar sauce.','Add fries +$3.50']]},
-{id:'wings',name:'Wings & Tenders',icon:'🍗',sub:'Wings & chicken tenders',items:[['Wings — 10','$18','Sauces: Buffalo, lemon pepper, garlic parmesan, maple butter, BBQ.'],['Chicken Tenders','', 'Large: 5 tenders $13 · Small: 3 tenders $10.','Add fries +$3.50']]},
-{id:'cheesesteaks',name:'Cheesesteaks',icon:'🥖',sub:'Ribeye & chicken',note:'Add mushrooms +$0.50 · Add fries +$3.50.',items:[['Riverside Ribeye Cheesesteak','', 'Onions and peppers, American or provolone.','Whole $21 · Half $10.50'],['Chicken Cheesesteak','', 'Whole $18 · Half $9']]},
-{id:'seafood',name:'Seafood',icon:'🐟',sub:'Fried haddock',items:[['Fried Haddock Filet','$18','With housemade tartar sauce.'],['Fried Haddock Sandwich','$19','','Add fries +$3.50']]},
-{id:'sides',name:'Sides',icon:'🍟',sub:'Fries, knots & mozzarella',items:[['Garlic Parmesan Fries','$8','Fries tossed with herb, garlic butter and parmesan cheese.'],['Garlic Knots — 8','$8'],['Mozzarella Sticks — 10','$10'],['Large Order of Fries','$6.50']]}
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "icon": "🍕",
+    "sub": "Build your own & specialties",
+    "note": "14-inch gluten-free cauliflower crust +$1.",
+    "items": [
+      [
+        "Build Your Own — 18-inch",
+        "$17",
+        "Pepperoni, sausage, ham, meatball, bacon, ricotta, banana pepper, green pepper, raw red onion, black olive, fresh jalapeño, mushroom, roasted red pepper, charred onion medley, pineapple, spinach, broccoli, arugula, hot honey, garlic oil.",
+        "+$2.50 per topping · Pepperoni +$3"
+      ],
+      [
+        "Meat Lovers",
+        "$24",
+        "Mozzarella, pepperoni, Fontanini sausage, bacon, sliced meatballs, diced ham."
+      ],
+      [
+        "Riverside White Pizza",
+        "$24",
+        "Alfredo base, mozzarella, ricotta, charred onion medley, bacon, broccoli, garlic oil, black pepper."
+      ],
+      [
+        "Adirondack Mushroom Pizza",
+        "$24",
+        "Alfredo base, mozzarella, baby bella, shiitake, oyster mushrooms, charred onion medley, garlic, fresh thyme, parmesan."
+      ],
+      [
+        "Margherita Pizza",
+        "$24",
+        "Mozzarella, house tomato sauce, fresh basil, olive oil."
+      ],
+      [
+        "Buffalo Chicken Pizza — White or Red",
+        "$24",
+        "Mozzarella, breaded chicken, red onion, ranch or blue cheese drizzle."
+      ],
+      [
+        "FIG Pizza",
+        "$24",
+        "Light layer of mozzarella, olive oil, dollops of fig spread, prosciutto, arugula, goat cheese, balsamic glaze."
+      ],
+      [
+        "Seasonal Pizza Special",
+        "$24",
+        "Rotating pizza specials capturing the essence of the season."
+      ],
+      [
+        "Caribbean Pineapple Pizza",
+        "$24",
+        "White base, mozzarella, ham, jerk-seasoned pineapple, scallion, crushed red pepper, bacon."
+      ]
+    ]
+  },
+  {
+    "id": "salads",
+    "name": "Salads",
+    "icon": "🥗",
+    "sub": "Three choices",
+    "items": [
+      [
+        "Caesar Salad",
+        "$11",
+        "Housemade dressing."
+      ],
+      [
+        "Greek Salad",
+        "$13",
+        "Romaine, cucumber, tomato, red onion, kalamata olives, feta, oregano-lemon vinaigrette."
+      ],
+      [
+        "Arugula Salad",
+        "$9",
+        "Fresh arugula, shaved parmesan, housemade lemon vinaigrette, cracked black pepper."
+      ]
+    ]
+  },
+  {
+    "id": "burgers",
+    "name": "Burgers",
+    "icon": "🍔",
+    "sub": "Smash & mushroom Swiss",
+    "note": "Add fries +$3.50 · Cooper Sharp cheese +$2.",
+    "items": [
+      [
+        "Single Smash Burger",
+        "$11.50"
+      ],
+      [
+        "Double Smash Burger",
+        "$15"
+      ],
+      [
+        "Mushroom Swiss Burger",
+        "",
+        "Single $11.50 · Double $15"
+      ]
+    ]
+  },
+  {
+    "id": "sandwiches",
+    "name": "Hot Sandwiches",
+    "icon": "🥪",
+    "sub": "Chicken & fried fish",
+    "items": [
+      [
+        "Chicken Parm",
+        "",
+        "House red sauce, garlic parmesan blend, mozzarella, Amoroso roll.",
+        "Whole $18.50 · Half $9.25"
+      ],
+      [
+        "Buffalo Chicken",
+        "",
+        "House buffalo sauce, lettuce, tomato, Swiss, Amoroso roll.",
+        "Whole $18.50 · Half $9.25"
+      ],
+      [
+        "Classic Chicken Breast Sandwich",
+        "$12",
+        "Grilled chicken breasts, lettuce, tomato, onion.",
+        "Add fries +$3.50"
+      ],
+      [
+        "Fried Fish Sandwich",
+        "$14",
+        "Fried cod filet, lettuce, tomato, onion & housemade tartar sauce.",
+        "Add fries +$3.50"
+      ]
+    ]
+  },
+  {
+    "id": "wings",
+    "name": "Wings & Tenders",
+    "icon": "🍗",
+    "sub": "Wings & chicken tenders",
+    "items": [
+      [
+        "10 Wings",
+        "$18",
+        "Buffalo, lemon pepper, garlic parmesan, maple butter, BBQ."
+      ],
+      [
+        "Large Order — 5 Tenders",
+        "$15",
+        "",
+        "Add fries +$3.50"
+      ],
+      [
+        "Small Order — 3 Tenders",
+        "$11",
+        "",
+        "Add fries +$3.50"
+      ]
+    ]
+  },
+  {
+    "id": "cheesesteaks",
+    "name": "Cheesesteaks",
+    "icon": "🥖",
+    "sub": "Ribeye & chicken",
+    "note": "Add Cooper Sharp cheese: $4 whole / $2 half. Add mushrooms $0.50. Add fries $3.50.",
+    "items": [
+      [
+        "Ribeye Cheesesteak",
+        "",
+        "With onions & peppers, American or provolone.",
+        "Whole $21 · Half $10.50"
+      ],
+      [
+        "Chicken Cheesesteak",
+        "",
+        "",
+        "Whole $18 · Half $9"
+      ]
+    ]
+  },
+  {
+    "id": "seafood",
+    "name": "Seafood",
+    "icon": "🐟",
+    "sub": "Fried haddock",
+    "note": "Add fries +$3.50.",
+    "items": [
+      [
+        "Fried Haddock Filet",
+        "$18",
+        "With housemade tartar."
+      ],
+      [
+        "Fried Haddock Sandwich",
+        "$19"
+      ]
+    ]
+  },
+  {
+    "id": "sides",
+    "name": "Sides",
+    "icon": "🍟",
+    "sub": "Fries, knots & mozzarella",
+    "items": [
+      [
+        "Garlic Parm Fries",
+        "$9.50",
+        "Fries tossed with herbs, garlic butter and parmesan cheese."
+      ],
+      [
+        "Garlic Knots",
+        "$8",
+        "8 knots."
+      ],
+      [
+        "Mozzarella Sticks",
+        "$11",
+        "10 sticks."
+      ],
+      [
+        "Large Order of Fries",
+        "$7"
+      ]
+    ]
+  }
 ];
 const illustrations={"pizza":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 7Q16-1 27 7L16 29Z M7 10Q16 4 25 10\"/><circle cx=\"15\" cy=\"13\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"1.6\"/></svg>","salads":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 15h26q-2 12-13 12T3 15Zm3 14h20M11 15Q2 5 10 4q8 1 6 11M16 15Q15 1 24 4q6 5-3 11\"/></svg>","burgers":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 13Q4 3 16 3t13 10ZM3 17h26M4 20q4 3 8 0t8 0 8 0M4 24h24q-1 5-5 5H9q-4 0-5-5Z M11 8h1m4-2h1m4 2h1\"/></svg>","sandwiches":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17 14 4q2-2 5 0l10 13-13 11Z M3 17h26M6 21l10 7 10-7M8 14l8-8 8 8\"/></svg>","wings":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 20Q1 14 7 6q6-7 13-2 6 4 2 12l-6 7-3 5q-2 3-4 0-4 1-4-2 0-2 4-6Z M11 19l5 4\"/></svg>","cheesesteaks":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22Q0 15 9 9l13-6q9-1 7 7L15 26Q7 31 3 22Z M5 20 24 7M10 20l3-6m4 0 3-5\"/></svg>","seafood":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16Q13 4 24 12l6-5v18l-6-5Q13 28 4 16Z M13 10q5 6 0 12\"/><circle cx=\"9\" cy=\"15\" r=\"1\"/></svg>","sides":"<svg viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 14h18l-3 15H10ZM8 14 5 4h4l4 10M14 14V2h4v12m2 0 4-11 4 2-3 9M14 19h4\"/> </svg>"};
 const home=document.getElementById('home'),detail=document.getElementById('detail'),content=document.getElementById('detail-content'),tiles=document.getElementById('tiles');
